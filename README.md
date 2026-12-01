@@ -6,7 +6,7 @@ In this project, I learned more about loops, conditions, classes, functions in P
 
 
 
-How to Run the Game
+## How to Run the Game
 Install Python.
 Install Pygame using python -m pip install pygame-ce.
 Download the project from GitHub.
