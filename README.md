@@ -3,6 +3,9 @@ Maze Escape is a Python game where the player controls a Pac-Man character and c
 I began by setting up a GitHub repository and completing my project proposal. After that, I began to code the game in Python with Pygame. I first created a simple black screen with a yellow circle that you could move using the arrow keys. Then I added maze walls, keys, locked exits, and five levels. I also added a timer, star ratings, hints, and a special final level with darkness and torchlight.
 I had several problems with this project. At first, I was confused about how GitHub Desktop worked and why my files weren't showing up. I also had some problems with Pygame, but I learned how to install the Community Edition. Another problem was that the game looked too simple. I tried to improve colors, the Pac-Man character, and menus. I added scrolling to some levels as they were not  fully visible on the screen. I also had a problem where the star ratings came up as boxes, but I fixed it by drawing the stars with Pygame.
 In this project, I learned more about loops, conditions, classes, functions in Python, and graphical programming. I also learned how to split my code into separate files and how to use GitHub to store my work. I have learned that programming takes more time than you expect, especially when you have to fix bugs and add new features.
+
+
+
 How to Run the Game
 Install Python.
 Install Pygame using python -m pip install pygame-ce.
